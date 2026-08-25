@@ -1,145 +1,1059 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gülsüm Utlu | Kişisel Web Sitesi</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Gülsüm Utlu | UGC & App Growth Specialist • Data Analyst • Full-Stack Developer</title>
+    <meta name="description" content="Gülsüm Utlu - Kişisel Portfolyo ve CV. UGC Content & App Growth, Data Analytics (SQL, Python, Power BI), Full-Stack Development (C#, .NET) ve Varşova EYE Deneyimi." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;850&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Ambient Background Blobs -->
+    <div class="ambient-glow glow-top-left"></div>
+    <div class="ambient-glow glow-bottom-right"></div>
+
+    <!-- ===== HEADER & NAVBAR ===== -->
     <header>
-      <div class="lang-switch">
-        <button class="lang-btn" id="tr-btn">
-          <img src="images/TR.jpeg" alt="Türkçe" class="flag-icon"> TR
-        </button>
-        <button class="lang-btn" id="en-btn">
-          <img src="images/ENG.jpeg" alt="English" class="flag-icon"> ENG
-        </button>
+      <div class="container nav-container">
+        <div class="logo-wrap">
+          <a href="#hero" class="logo-text">
+            <span>Gülsüm</span>Utlu
+          </a>
+          <span class="status-dot" id="status-badge">Fırsatlara Açık</span>
+        </div>
+
+        <nav id="nav-menu">
+          <ul>
+            <li><a id="nav-home" href="#hero" class="active">Anasayfa</a></li>
+            <li><a id="nav-ugc" href="#ugc-growth">UGC & Büyüme</a></li>
+            <li><a id="nav-data" href="#data-analytics">Veri Analitiği</a></li>
+            <li><a id="nav-tech" href="#fullstack-tech">Yazılım</a></li>
+            <li><a id="nav-story" href="#poland-story">Hikayem & Galeri</a></li>
+            <li><a id="nav-timeline" href="#timeline">Deneyim</a></li>
+            <li><a id="nav-contact" href="#contact">İletişim & CV</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-controls">
+          <!-- Language Switcher -->
+          <div class="lang-switch">
+            <button class="lang-btn active" id="tr-btn" aria-label="Türkçe">
+              <img src="images/TR.jpeg" alt="TR" class="flag-img"> TR
+            </button>
+            <button class="lang-btn" id="en-btn" aria-label="English">
+              <img src="images/ENG.jpeg" alt="EN" class="flag-img"> EN
+            </button>
+          </div>
+
+          <!-- Theme Toggle (Dark/Light) -->
+          <button class="icon-btn" id="theme-toggle" aria-label="Temayı Değiştir">
+            <i class="fa-solid fa-moon" id="theme-icon"></i>
+          </button>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="mobile-toggle" id="mobile-toggle" aria-label="Menüyü Aç/Kapat">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
       </div>
-      <nav>
-        <ul>
-          <li><a id="nav-home" href="#anasayfa">Anasayfa</a></li>
-          <li><a id="nav-about" href="#hakkimda">Hakkımda</a></li>
-          <li><a id="nav-hobbies" href="#hobiler">Hobiler</a></li>
-          <li><a id="nav-projects" href="#projelerim">Projeler</a></li>
-          <li><a id="nav-contact" href="#iletisim">İletişim</a></li>
-        </ul>
-      </nav>
     </header>
 
     <main>
+      <!-- ===== HERO SECTION (BENTO STYLE) ===== -->
       <section id="hero">
-        <img src="images/fotograf.jpg" alt="Fotoğrafım">
-        <h1 id="hero-title">Sayfama Hoş Geldiniz</h1>
-      </section>
-
-      <section id="hakkimda">
-        <h2 id="about-title">Hakkımda</h2>
-        <article>
-          <p id="about-text">
-            Merhaba! Ben Gülsüm Utlu. Şu sıralar Java’nın güçlü dünyasında gezinirken, bir yandan da back-end geliştirme alanında sağlam adımlar atıyorum. Hedefim net: Full Stack Developer olarak yazılım projelerine uçtan uca katkı sağlamak. Frontend ve backend’in birleştiği yerde, hem teknik bilgiye hem de kullanıcıyı anlayan bir bakış açısına ihtiyaç olduğuna inanıyorum. İşte ben tam da bu dengeyi kurmak için buradayım. Kod yazarken sadece çalışmasını değil, sürdürülebilir ve okunabilir olmasını da önemsiyorum. Takım içinde paylaşımcı, öğrenmeye açık ve çözüm odaklı bir yapım var.
-          </p>
-        </article>
-      </section>
-
-      <section id="hobiler">
-        <h2 id="hobbies-title">Hobiler</h2>
-        <article>
-          <p id="hobbies-text">
-            Kod yazmadığım zamanlarda kendimi ruhen ve zihnen besleyen alanlara yöneliyorum. Doğayla iç içe olmayı sevdiğim için trekking vazgeçilmezlerimden biri. Uzun yürüyüşlerde hem bedenimi dinlendiriyor hem de zihnimi toparlıyorum. Boş zamanlarımda kitap okumak en keyif aldığım aktivitelerden biri. Favori romanım Gurur ve Önyargı, dönem kurgusuyla ve karakter derinliğiyle beni her okumada yeniden etkiliyor. Müzik ise hayatımın arka planında hep var. Farklı türlerde müzikler dinleyerek hem odaklanıyor hem de ilham alıyorum. Ayrıca düzenli olarak pilates yapıyorum; bu hem bedenimi güçlü tutuyor hem de disiplinli bir yaşam tarzını destekliyor. Yeni fikirler üretmeyi ve kendi projelerimi geliştirmeyi de çok seviyorum. Her yeni proje, kendimi ifade edebileceğim yeni bir alan gibi geliyor.
-          </p>
-          <div class="gallery">
-            <div class="gallery-item">
-              <img src="images/33031.jpg" alt="Trekking" onclick="openModal(this)">
-            </div>
-             <div class="gallery-item">
-              <img src="images/33044.jpg" alt="Trekking" onclick="openModal(this)">
-            </div>
-             <div class="gallery-item">
-              <img src="images/codding.jpeg" alt="Kod" onclick="openModal(this)">
-            </div>
-            <div class="gallery-item">
-              <img src="images/prideandprjdc.jpeg" alt="Kitap" onclick="openModal(this)">
-            </div>
-            <div class="gallery-item">
-              <img src="images/concer.jpeg" alt="Müzik" onclick="openModal(this)">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-welcome-badge" id="hero-badge">
+              <i class="fa-solid fa-sparkles"></i>
+              <span>Global & Remote Fırsatlara Açık</span>
             </div>
             
+            <h1 class="hero-title" id="hero-title">
+              Merhaba, Ben <br>
+              <span class="gradient-text">Gülsüm Utlu</span>
+            </h1>
+
+            <p class="hero-subtitle" id="hero-subtitle">
+              Where Data-Driven Analytics Meets Creative Growth & Full-Stack Tech
+            </p>
+
+            <p class="hero-bio" id="hero-bio">
+              Yönetim Bilişim Sistemleri (MIS - %100 İngilizce) altyapısına sahibim. Polonya'da Erasmus for Young Entrepreneurs (EYE) programında uluslararası iş ekosisteminde yer alıyorum. 8 aylık C#/.NET stajımdan gelen güçlü teknik altyapımı, Power BI ve Python ile veri analitiği yetkinliklerimi ve Sone müzik uygulamasındaki UGC / viral video büyüme tecrübemi bir araya getirerek ölçeklenebilir değer üretiyorum.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#ugc-growth" class="btn btn-primary" id="hero-btn-projects">
+                <i class="fa-solid fa-rocket"></i> Uzmanlık Alanlarımı Keşfet
+              </a>
+              <a href="#cv-downloads" class="btn btn-outline" id="hero-btn-cv">
+                <i class="fa-solid fa-file-pdf"></i> CV İndir
+              </a>
+              <a href="#contact" class="btn btn-outline" id="hero-btn-contact">
+                <i class="fa-solid fa-paper-plane"></i> İletişim
+              </a>
+            </div>
+
+            <!-- Bento Mini Stat Cards -->
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-num">8+ <span>Ay</span></div>
+                <div class="stat-label" id="stat-intern">Full-Stack Stajı</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">10K+ <span>Takipçi</span></div>
+                <div class="stat-label" id="stat-creator">Organik Büyüme</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">4+ <span>Dashboard</span></div>
+                <div class="stat-label" id="stat-bi">Power BI & SQL</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">EYE <span>Polonya</span></div>
+                <div class="stat-label" id="stat-global">Global Deneyim</div>
+              </div>
+            </div>
           </div>
-        </article>
+
+          <!-- Hero Image & Floating Cards -->
+          <div class="hero-visual">
+            <div class="hero-image-wrapper">
+              <img src="images/hero-portrait.jpg" alt="Gülsüm Utlu - Portre" id="hero-img" />
+            </div>
+
+            <!-- Floating Badges -->
+            <div class="floating-card floating-ugc">
+              <div class="floating-icon"><i class="fa-brands fa-tiktok"></i></div>
+              <div>
+                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-sone-sub">Sone Music App</div>
+                <div id="fb-sone-title">UGC & Büyüme Lideri</div>
+              </div>
+            </div>
+
+            <div class="floating-card floating-data">
+              <div class="floating-icon"><i class="fa-solid fa-chart-pie"></i></div>
+              <div>
+                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-data-sub">Veri & Analitik</div>
+                <div>SQL • Python • Power BI</div>
+              </div>
+            </div>
+
+            <div class="floating-card floating-tech">
+              <div class="floating-icon"><i class="fa-solid fa-code"></i></div>
+              <div>
+                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-tech-sub">Basefy (8 Ay Staj)</div>
+                <div>C# • .NET • Full-Stack</div>
+              </div>
+            </div>
+
+            <div class="floating-card floating-location">
+              <div class="floating-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-loc-sub">Lokasyon</div>
+                <div id="fb-loc-val">Varşova (EYE) / TR</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="projelerim">
-        <h2 id="projects-title">Projelerim</h2>
-        <article>
-          <h3 id="project1-title">Car-web (HTML, CSS, JS)</h3>
-          <p id="project1-desc">
-            Bu projede, araba kiralama hizmeti sunan bir web sitesi geliştirdim. Site, kullanıcıların farklı araba modellerini inceleyebileceği, rezervasyon yapabileceği ve iletişim kurabileceği şekilde tasarlandı. HTML, CSS(Bootstrap) ve JavaScript kullanarak modern, responsive ve kullanıcı dostu bir arayüz oluşturdum. Projenin amacı, kullanıcıların kolayca araç kiralayabilmesini sağlamaktır.
-          </p>
-        </article>
-        <article>
-          <h3 id="project2-title">Spotify</h3>
-          <p id="project2-desc">
-            Bu proje, Spotify arayüzünün bir uyarlamasıdır.Amacım, HTML ve CSS (Bootstrap) kullanarak bu teknolojileri birleştirmek ve pratik yapmaktı.  
-          </p>
-        </article>
-        <article>
-          <h3 id="project3-title">WebProje (HTML, CSS, JS)</h3>
-          <p id="project3-desc">
-            Bu projede, Çorum şehrini tanıtan kapsamlı bir web sitesi geliştirdim. Sitede Çorum'un tarihçesi, gezilecek yerleri ve yöresel yemekleri detaylı şekilde tanıtılmakta. Ayrıca ziyaretçilerin kolayca iletişime geçebilmesi için bir iletişim formu da ekledim. Projenin amacı, Çorum'u dijital ortamda etkili ve modern bir şekilde tanıtmaktır.
-          </p>
-        </article>
-        <article>
-          <h3 id="project4-title">Menü Görseli (HTML & CSS)</h3>
-          <p id="project4-desc">
-            Sadece HTML ve CSS kullanarak modern ve kullanıcı dostu bir menü tasarımı oluşturdum. Bu menü, farklı cihazlarda sorunsuz çalışacak şekilde responsive olarak tasarlanmıştır ve sade arayüzüyle öne çıkmaktadır.
-          </p>
-        </article>
-        <article>
-          <h3 id="project5-title">Form Sitesi (HTML & CSS)</h3>
-          <p id="project5-desc">
-            HTML ve CSS ile hazırladığım bu projede, kullanıcıların kolayca bilgi girebileceği ve etkileşimde bulunabileceği şık bir form arayüzü tasarladım. Formun amacı, kullanıcı deneyimini ön planda tutarak sade ve anlaşılır bir iletişim ortamı sunmaktır.
-          </p>
-        </article>
-        <article>
-          <h3 id="project6-title">FPS Oyun (Unity & C#)</h3>
-          <p id="project6-desc">
-            Farklı alanlara olan ilgim sayesinde Unity ve C# kullanarak bir FPS (First Person Shooter) tarzında oyun geliştirdim. Bu projede temel oyun mekaniği, karakter kontrolü ve düşmanların ana karakteri otomatik takip edebilmesi için yapay zeka entegre ettim. Oyun geliştirme süreci, yazılım ve tasarım becerilerimi farklı bir boyuta taşımamı sağladı.
-          </p>
-        </article>
-        <p id="github-link" style="text-align:center; margin-top:1.5rem; color:#2c3e50; font-size:1rem;">
-          (Tüm projelerime <a href="https://github.com/utluuu" target="_blank" style="color:#3498db; text-decoration:underline;">GitHub</a> sayfamdan ulaşabilirsiniz.)
-        </p>
+      <!-- ===== ROLE FILTER NAVIGATION TABS ===== -->
+      <div class="container role-filter-wrapper">
+        <div class="role-tabs" id="role-tabs">
+          <button class="role-tab-btn active" data-filter="all">
+            <i class="fa-solid fa-layer-group"></i> <span id="tab-all">Tüm Alanlar</span>
+          </button>
+          <button class="role-tab-btn tab-ugc" data-filter="ugc">
+            <i class="fa-solid fa-video"></i> <span id="tab-ugc">UGC & App Growth</span>
+          </button>
+          <button class="role-tab-btn tab-data" data-filter="data">
+            <i class="fa-solid fa-chart-line"></i> <span id="tab-data">Data Analytics & BI</span>
+          </button>
+          <button class="role-tab-btn tab-tech" data-filter="tech">
+            <i class="fa-solid fa-laptop-code"></i> <span id="tab-tech">Full-Stack & Yazılım</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ===== PART 1: UGC, SHORT-FORM & APP GROWTH (BENTO GRID) ===== -->
+      <section id="ugc-growth" class="pillar-section" data-category="ugc">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge badge-ugc">
+              <i class="fa-solid fa-bullhorn"></i> <span id="ugc-badge-text">Part 1 • Yaratıcı Büyüme & Pazarlama</span>
+            </span>
+            <h2 class="section-title" id="ugc-sec-title">UGC, Kısa Video Stratejisi & App Growth</h2>
+            <p class="section-desc" id="ugc-sec-desc">
+              Kullanıcı odaklı viral hikaye anlatımı, ASO optimizasyonu ve analitik kreatif test süreçleri ile mobil uygulamalarda organik kullanıcı edinimini ölçeklendiriyorum.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <!-- Bento Card 1: Sone Music App (Col-Span-7) -->
+            <div class="bento-card col-span-7 bento-ugc-accent">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-ugc"><i class="fa-solid fa-music"></i></div>
+                  <span class="card-status-pill">11/2025 - Günümüz</span>
+                </div>
+                <h3 class="card-title" id="sone-title">Sone (Mobil Müzik Uygulaması)</h3>
+                <div class="card-company" id="sone-role"><i class="fa-solid fa-briefcase"></i> UGC & İçerik Uzmanı (Remote)</div>
+                <p class="card-desc" id="sone-desc">
+                  Mobil müzik uygulaması Sone için organik kullanıcı edinimine odaklanan UGC ve TikTok video konseptlerini yönetiyor, viral kancalar ve yüksek dönüşümlü formatlar geliştiriyorum.
+                </p>
+                <ul class="card-features">
+                  <li id="sone-f1">Görsel tempo, ekran demoları ve net CTA içeren detaylı içerik üretici briefleri (Creator Briefing) hazırlama.</li>
+                  <li id="sone-f2">Gelen üretici videolarının QA kalite kontrolünü ve revizyon akışlarını yönetme.</li>
+                  <li id="sone-f3">3 saniye kanca oranı (hook rate), izlenme süresi ve CTR metriklerini analiz ederek içerik yol haritasını optimize etme.</li>
+                </ul>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">UGC Video</span>
+                  <span class="tag">TikTok Organic</span>
+                  <span class="tag">Viral Hooks</span>
+                  <span class="tag">Creator Briefing</span>
+                  <span class="tag">Video QA</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 2: 10K+ Personal Brand (Col-Span-5) -->
+            <div class="bento-card col-span-5 bento-ugc-accent">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-ugc"><i class="fa-solid fa-users"></i></div>
+                  <span class="card-status-pill">01/2023 - 12/2024</span>
+                </div>
+                <h3 class="card-title" id="creator-title">Kişisel Marka & Topluluk</h3>
+                <div class="card-company" id="creator-role"><i class="fa-solid fa-chart-line"></i> İçerik Üreticisi & Büyüme (10K+)</div>
+                <p class="card-desc" id="creator-desc">
+                  Kısa formatlı videolar ile 0'dan 10.000+ aktif takipçiye ulaşan organik bir sosyal medya topluluğu kurdum ve büyüttüm.
+                </p>
+                <ul class="card-features">
+                  <li id="creator-f1">100+ farklı kreatif format test ederek en yüksek etkileşim ve kanca oranına sahip şablonları belirleme.</li>
+                  <li id="creator-f2">Fikir geliştirme, senaryo yazımı, çekim, kurgu ve topluluk etkileşimini uçtan uca yönetme.</li>
+                  <li id="creator-f3">İzleyici geri bildirimlerini analiz ederek sürekli kreatif iterasyon yapma.</li>
+                </ul>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">10K+ Community</span>
+                  <span class="tag">100+ Hooks Tested</span>
+                  <span class="tag">Short-Form Video</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 3: ASO & Growth Studies (Col-Span-12) -->
+            <div class="bento-card col-span-12">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-ugc"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                  <span class="card-status-pill">App Store Optimization</span>
+                </div>
+                <h3 class="card-title" id="aso-title">App Store Optimization (ASO) & Büyüme</h3>
+                <div class="card-company" id="aso-role"><i class="fa-solid fa-mobile-screen-button"></i> Astro & Sensor Tower Analitiği</div>
+                <p class="card-desc" id="aso-desc">
+                  Mobil uygulamaların mağaza içi görünürlüğünü ve organik indirmelerini artırmak için veri odaklı ASO stratejileri uyguladım.
+                </p>
+                <div class="bento-grid" style="margin-top: 1rem; gap: 1rem;">
+                  <div class="bento-card col-span-6" style="background: var(--bg-card-subtle); padding: 1.25rem;">
+                    <h4 style="font-size: 0.95rem; font-weight: 750; margin-bottom: 0.3rem; color: var(--text-main);"><i class="fa-solid fa-language"></i> Flashcard Dil Uygulaması</h4>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);" id="aso-f1">Astro ve Sensor Tower ile anahtar kelime boşluk analizi ve görsel optimizasyon yapılarak %15-20 organik arama görünürlüğü artışı.</p>
+                  </div>
+                  <div class="bento-card col-span-6" style="background: var(--bg-card-subtle); padding: 1.25rem;">
+                    <h4 style="font-size: 0.95rem; font-weight: 750; margin-bottom: 0.3rem; color: var(--text-main);"><i class="fa-solid fa-wand-magic-sparkles"></i> Manifest & Affirmation Uygulaması</h4>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);" id="aso-f2">Yüksek niyetli arama terimleri analizi ile mağaza listeleme ve ikon/ekran görüntüsü optimizasyonu.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">ASO</span>
+                  <span class="tag">Sensor Tower</span>
+                  <span class="tag">Astro Tools</span>
+                  <span class="tag">Keyword Gap Analysis</span>
+                  <span class="tag">Metadata Optimization</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- UGC & Content Framework Bento Banner -->
+          <div class="framework-banner">
+            <h3 style="font-size: 1.3rem; font-weight: 850; color: var(--text-main); display: flex; align-items: center; gap: 0.5rem;" id="framework-title">
+              <i class="fa-solid fa-arrows-spin" style="color: var(--accent-ugc);"></i> 4 Aşamalı UGC & Büyüme Metodolojisi
+            </h3>
+            <div class="framework-steps">
+              <div class="step-card">
+                <div class="step-num">01</div>
+                <div class="step-title" id="step1-title">Kreatif & Kanca Araştırması</div>
+                <div class="step-desc" id="step1-desc">Rakip kreatifleri, TikTok trendleri ve hedef kitle ağrı noktalarından yüksek potansiyelli kancalar (hooks) çıkarımı.</div>
+              </div>
+              <div class="step-card">
+                <div class="step-num">02</div>
+                <div class="step-title" id="step2-title">Senaryo & A/B Varyasyonları</div>
+                <div class="step-desc" id="step2-desc">Farklı görsel tempolar, ekran demoları ve net aksiyon çağrıları (CTA) içeren yapılandırılmış senaryolar.</div>
+              </div>
+              <div class="step-card">
+                <div class="step-num">03</div>
+                <div class="step-title" id="step3-title">Üretici Briefing & Video QA</div>
+                <div class="step-desc" id="step3-desc">İçerik üreticilerine standartlaştırılmış yönergeler ve revizyon akışı ile yüksek kaliteli video teslimi.</div>
+              </div>
+              <div class="step-card">
+                <div class="step-num">04</div>
+                <div class="step-title" id="step4-title">Veri Analizi & Sürekli İterasyon</div>
+                <div class="step-desc" id="step4-desc">3-saniye kanca oranı, retention ve tıklama oranına (CTR) göre sürekli yeni kreatif testleri.</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="iletisim">
-        <h2 id="contact-title">İletişim Formu</h2>
-        <form id="contact-form" action="https://formspree.io/f/xldleokl" method="POST">
-          <div class="form-group">
-            <label for="name" id="label-name">Adınız:</label>
-            <input type="text" id="name" name="name" required />
+      <!-- ===== PART 2: DATA ANALYTICS & BI (BENTO GRID) ===== -->
+      <section id="data-analytics" class="pillar-section" data-category="data">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge badge-data">
+              <i class="fa-solid fa-database"></i> <span id="data-badge-text">Part 2 • Veri Analitiği & İş Zekası</span>
+            </span>
+            <h2 class="section-title" id="data-sec-title">Data Analytics, SQL & Power BI Dashboards</h2>
+            <p class="section-desc" id="data-sec-desc">
+              Ham verileri temizleme, SQL sorgulama, Python keşifsel veri analizi (EDA) ve Power BI/DAX ile karar alıcılar için interaktif iş panolarına dönüştürme.
+            </p>
           </div>
-          <div class="form-group">
-            <label for="email" id="label-email">E-posta:</label>
-            <input type="email" id="email" name="email" required />
+
+          <div class="bento-grid">
+            <!-- Bento Flagship: NorthStar Commerce (Col-Span-7) -->
+            <div class="bento-card col-span-7 bento-data-accent bento-hero-flagship">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-data"><i class="fa-solid fa-cart-shopping"></i></div>
+                  <span class="card-status-pill" style="background: rgba(2, 132, 199, 0.12); color: var(--accent-data);">Flagship Project</span>
+                </div>
+                <h3 class="card-title" id="p-northstar-title">NorthStar Commerce Analytics</h3>
+                <div class="card-company"><i class="fa-solid fa-chart-column"></i> SQL Server, Python, Power BI, DAX</div>
+                <p class="card-desc" id="p-northstar-desc">
+                  Satış, müşteri, ürün, teslimat, iade, geri ödeme ve memnuniyet verilerini tek bir kapsamlı e-ticaret analitiği çatısı altında birleştirdim.
+                </p>
+                <div class="data-metric-grid">
+                  <div class="data-metric">
+                    <span class="data-metric-val">360°</span>
+                    <span class="data-metric-lbl">Müşteri & Kârlılık</span>
+                  </div>
+                  <div class="data-metric">
+                    <span class="data-metric-val">Multi-Page</span>
+                    <span class="data-metric-lbl">Power BI Dashboard</span>
+                  </div>
+                </div>
+                <ul class="card-features">
+                  <li id="p-northstar-f1">Python ile veri temizleme ve keşifsel analiz (EDA) gerçekleştirildi.</li>
+                  <li id="p-northstar-f2">Yeniden kullanılabilir DAX ölçütleri ve çok sayfalı Power BI raporu modellendi.</li>
+                  <li id="p-northstar-f3">Gelir, ürün performansı, kurye verimliliği ve iade trendleri raporlandı.</li>
+                </ul>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">SQL Server</span>
+                  <span class="tag">Python EDA</span>
+                  <span class="tag">Power BI</span>
+                  <span class="tag">DAX</span>
+                  <span class="tag">Data Modeling</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 2: Sales Performance (Col-Span-5) -->
+            <div class="bento-card col-span-5 bento-data-accent">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-data"><i class="fa-solid fa-sack-dollar"></i></div>
+                  <span class="card-status-pill">Satış & Gelir</span>
+                </div>
+                <h3 class="card-title" id="p-sales-title">Satış Performansı Dashboard'u</h3>
+                <div class="card-company"><i class="fa-solid fa-chart-column"></i> SQL Server, Python, Power BI, DAX</div>
+                <p class="card-desc" id="p-sales-desc">
+                  2.500 sipariş satırı ve 1.250 sipariş verisi analiz edilerek aylık, bölgesel ve satış kanalı bazlı gelir performansları incelendi.
+                </p>
+                <div class="data-metric-grid">
+                  <div class="data-metric">
+                    <span class="data-metric-val">$428.6K</span>
+                    <span class="data-metric-lbl">Toplam Gelir</span>
+                  </div>
+                  <div class="data-metric">
+                    <span class="data-metric-val">%31.1</span>
+                    <span class="data-metric-lbl">Kâr Marjı</span>
+                  </div>
+                </div>
+                <ul class="card-features">
+                  <li id="p-sales-f1">KPI takibi ile bölgesel ve kategori bazlı ciro trendleri.</li>
+                  <li id="p-sales-f2">Python ile aykırı değer kontrolleri, SQL ile veri dönüşümleri.</li>
+                </ul>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">SQL Server</span>
+                  <span class="tag">Power BI</span>
+                  <span class="tag">DAX</span>
+                  <span class="tag">KPI Modeling</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 3: HR Analytics (Col-Span-6) -->
+            <div class="bento-card col-span-6">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-data"><i class="fa-solid fa-user-group"></i></div>
+                  <span class="card-status-pill">İK Analitiği</span>
+                </div>
+                <h3 class="card-title" id="p-hr-title">İK Analitiği & İşten Ayrılma Panosu</h3>
+                <div class="card-company"><i class="fa-solid fa-chart-column"></i> SQL Server, Power BI, DAX</div>
+                <p class="card-desc" id="p-hr-desc">
+                  1.800 çalışan kaydı ve 193 işten ayrılma vakası analiz edilerek ayrılma kök nedenleri ortaya konuldu.
+                </p>
+                <div class="data-metric-grid">
+                  <div class="data-metric">
+                    <span class="data-metric-val">1,800</span>
+                    <span class="data-metric-lbl">Çalışan Kaydı</span>
+                  </div>
+                  <div class="data-metric">
+                    <span class="data-metric-val">%10.7</span>
+                    <span class="data-metric-lbl">Ayrılma Oranı</span>
+                  </div>
+                </div>
+                <ul class="card-features">
+                  <li id="p-hr-f1">Departman, fazla mesai, iş tatmini ve demografik kırılımlara göre analiz.</li>
+                  <li id="p-hr-f2">İş gücü yönetimi ve yetenek tutundurma için özel İK metrikleri.</li>
+                </ul>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">SQL Server</span>
+                  <span class="tag">HR KPIs</span>
+                  <span class="tag">Power BI</span>
+                  <span class="tag">DAX</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 4: Customer Churn (Col-Span-6) -->
+            <div class="bento-card col-span-6">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-data"><i class="fa-solid fa-user-minus"></i></div>
+                  <span class="card-status-pill">Müşteri Kaybı</span>
+                </div>
+                <h3 class="card-title" id="p-churn-title">Müşteri Terk Analizi (Customer Churn)</h3>
+                <div class="card-company"><i class="fa-solid fa-chart-column"></i> SQL Server, Python, Power BI</div>
+                <p class="card-desc" id="p-churn-desc">
+                  2.000 müşteri verisi analiz edilerek %24.8 terk oranı ölçüldü; sözleşme tipi ve destek etkileşimlerinin churn üzerindeki etkileri modellendi.
+                </p>
+                <div class="data-metric-grid">
+                  <div class="data-metric">
+                    <span class="data-metric-val">2,000</span>
+                    <span class="data-metric-lbl">Müşteri Verisi</span>
+                  </div>
+                  <div class="data-metric">
+                    <span class="data-metric-val">%24.8</span>
+                    <span class="data-metric-lbl">Churn Oranı</span>
+                  </div>
+                </div>
+                <ul class="card-features">
+                  <li id="p-churn-f1">12 adet SQL sorgusu ile derinlemesine ilişkisel analiz.</li>
+                  <li id="p-churn-f2">Python EDA ile değişkenler arası korelasyon bulguları.</li>
+                </ul>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">SQL Queries</span>
+                  <span class="tag">Python EDA</span>
+                  <span class="tag">Power BI</span>
+                  <span class="tag">Retention</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 5: Skills Stack (Col-Span-12) -->
+            <div class="bento-card col-span-12 skills-wrapper">
+              <h3 class="skills-category-title"><i class="fa-solid fa-layer-group" style="color: var(--accent-data);"></i> Veri & İş Zekası Yetkinlikleri</h3>
+              <div class="tech-tags" style="gap: 0.65rem;">
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-solid fa-database"></i> SQL Server (T-SQL)</span>
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-brands fa-python"></i> Python (pandas, NumPy, Matplotlib)</span>
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-solid fa-chart-pie"></i> Power BI & DAX</span>
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-solid fa-table"></i> Power Query</span>
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-solid fa-file-excel"></i> Excel (Pivot, VLOOKUP, XLOOKUP)</span>
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-solid fa-book-bookmark"></i> Jupyter Notebook</span>
+                <span class="tag" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+              </div>
+            </div>
           </div>
-          <div class="form-group">
-            <label for="message" id="label-message">Mesajınız:</label>
-            <textarea id="message" name="message" required></textarea>
+        </div>
+      </section>
+
+      <!-- ===== PART 3: FULL-STACK & SOFTWARE DEV (BENTO GRID) ===== -->
+      <section id="fullstack-tech" class="pillar-section" data-category="tech">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge badge-tech">
+              <i class="fa-solid fa-laptop-code"></i> <span id="tech-badge-text">Part 3 • Yazılım & Full-Stack</span>
+            </span>
+            <h2 class="section-title" id="tech-sec-title">Full-Stack & Yazılım Geliştirme</h2>
+            <p class="section-desc" id="tech-sec-desc">
+              Basefy şirketindeki 8 aylık C#/.NET ve SQL Server staj deneyimim, RESTful API entegrasyonları, modern web ve Unity oyun geliştirme projelerim.
+            </p>
           </div>
-          <button type="submit" id="contact-submit">Gönder</button>
-        </form>
-        <div id="form-success"></div>
+
+          <div class="bento-grid">
+            <!-- Featured Internship: Basefy (Col-Span-12) -->
+            <div class="bento-card col-span-12 bento-tech-accent bento-hero-flagship">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-tech"><i class="fa-solid fa-building"></i></div>
+                  <span class="card-status-pill" style="background: rgba(124, 58, 237, 0.12); color: var(--accent-tech);">06/2024 - 01/2025 • 8 Ay</span>
+                </div>
+                <h3 class="card-title" id="basefy-title">Basefy Company — Uzun Dönem Yazılım Stajyeri</h3>
+                <div class="card-company"><i class="fa-solid fa-code-branch"></i> C#, .NET, SQL Server, REST APIs, Agile / Scrum</div>
+                <p class="card-desc" id="basefy-desc">
+                  Basefy bünyesinde Agile/Scrum metodolojisiyle çalışan yazılım ekibiyle gerçek dünya projelerinde 8 ay boyunca aktif rol aldım.
+                </p>
+                <div class="bento-grid" style="margin-top: 1rem; gap: 1rem;">
+                  <div class="bento-card col-span-4" style="background: var(--bg-card-subtle); padding: 1.25rem;">
+                    <h4 style="font-size: 0.95rem; margin-bottom: 0.35rem; color: var(--text-main);"><i class="fa-solid fa-server"></i> Backend & Veritabanı</h4>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);" id="basefy-p1">C# ve .NET kullanarak backend servisleri, API geliştirme ve SQL Server veritabanı operasyonları.</p>
+                  </div>
+                  <div class="bento-card col-span-4" style="background: var(--bg-card-subtle); padding: 1.25rem;">
+                    <h4 style="font-size: 0.95rem; margin-bottom: 0.35rem; color: var(--text-main);"><i class="fa-solid fa-vial-circle-check"></i> Test & Entegrasyon</h4>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);" id="basefy-p2">Sistem testleri, hata ayıklama (debugging), API uç noktaları doğrulama ve teknik ürün anlayışı.</p>
+                  </div>
+                  <div class="bento-card col-span-4" style="background: var(--bg-card-subtle); padding: 1.25rem;">
+                    <h4 style="font-size: 0.95rem; margin-bottom: 0.35rem; color: var(--text-main);"><i class="fa-brands fa-git-alt"></i> Takım & Git</h4>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);" id="basefy-p3">Git ile versiyon kontrolü, pull request incelemeleri ve sprint toplantılarında aktif iş birliği.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">C# (.NET)</span>
+                  <span class="tag">SQL Server</span>
+                  <span class="tag">RESTful APIs</span>
+                  <span class="tag">Agile / Scrum</span>
+                  <span class="tag">Git & GitHub</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Software Project 1: Car-web (Col-Span-4) -->
+            <div class="bento-card col-span-4">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-tech"><i class="fa-solid fa-car"></i></div>
+                  <span class="card-status-pill">Web Uygulaması</span>
+                </div>
+                <h3 class="card-title" style="font-size: 1.2rem;">Car-web (Araç Kiralama)</h3>
+                <div class="card-company">HTML5, CSS3, JavaScript</div>
+                <p class="card-desc" id="proj-car-desc">
+                  Kullanıcıların araç modellerini listeleyebileceği, detayları inceleyebileceği ve rezervasyon yapabileceği modern web platformu.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Bootstrap</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Software Project 2: FPS Game Unity (Col-Span-4) -->
+            <div class="bento-card col-span-4">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-tech"><i class="fa-solid fa-gamepad"></i></div>
+                  <span class="card-status-pill">Oyun Geliştirme</span>
+                </div>
+                <h3 class="card-title" style="font-size: 1.2rem;">3D FPS Oyunu (Unity)</h3>
+                <div class="card-company">Unity Engine, C#, AI</div>
+                <p class="card-desc" id="proj-fps-desc">
+                  Karakter kontrolü, silah mekanikleri ve düşmanların ana karakteri otomatik takip edebilmesi için yapay zeka entegre edilmiş 3D FPS oyunu.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">Unity 3D</span>
+                  <span class="tag">C# Scripting</span>
+                  <span class="tag">Enemy AI</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Software Project 3: WebProje City Guide (Col-Span-4) -->
+            <div class="bento-card col-span-4">
+              <div class="card-top">
+                <div class="card-icon-tag">
+                  <div class="card-icon icon-tech"><i class="fa-solid fa-landmark"></i></div>
+                  <span class="card-status-pill">Şehir Portalı</span>
+                </div>
+                <h3 class="card-title" style="font-size: 1.2rem;">WebProje (Şehir Rehberi)</h3>
+                <div class="card-company">HTML, CSS, JavaScript</div>
+                <p class="card-desc" id="proj-city-desc">
+                  Tarihçe, gezilecek yerler, yöresel lezzetler ve interaktif iletişim modülü içeren kullanıcı dostu şehir tanıtım platformu.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tech-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS Layout</span>
+                  <span class="tag">Interactive UI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PART 4: POLAND EYE JOURNEY, STORY & GALLERY ===== -->
+      <section id="poland-story">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge badge-ugc">
+              <i class="fa-solid fa-earth-europe"></i> <span id="story-badge-text">Part 4 • Uluslararası Deneyim & Yaşam</span>
+            </span>
+            <h2 class="section-title" id="story-sec-title">Polonya (EYE) Yolculuğum & Hikayem</h2>
+            <p class="section-desc" id="story-sec-desc">
+              Erasmus for Young Entrepreneurs programı ile Polonya'daki iş ekosistemi, kültürlerarası iletişim, doğa tutkum ve yaşam tarzım.
+            </p>
+          </div>
+
+          <div class="story-wrapper">
+            <div class="story-content">
+              <p class="story-text" id="story-p1">
+                Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi <strong>Yönetim Bilişim Sistemleri (MIS - %100 İngilizce)</strong> altyapımın ardından, Avrupa Birliği'nin prestijli <strong>Erasmus for Young Entrepreneurs (EYE)</strong> programı kapsamında <strong>Varşova, Polonya</strong>'ya geldim.
+              </p>
+              <p class="story-text" id="story-p2">
+                Varşova'da günlük olarak C1 seviyesinde profesyonel İngilizce iletişim kuruyor, global iş kültürü, mobil uygulama geliştiriciliği ve büyüme stratejileri üzerine deneyim kazanıyorum. Boş zamanlarımda ise Lublin gibi Polonya'nın tarihi ve doğal rotalarını keşfetmekten büyük keyif alıyorum.
+              </p>
+              <div class="story-highlights">
+                <div class="story-pill">
+                  <span class="story-pill-icon">🎓</span>
+                  <span id="pill-edu">YBS (MIS - %100 İngilizce) Altyapısı & YetGen Akademi</span>
+                </div>
+                <div class="story-pill">
+                  <span class="story-pill-icon">🌍</span>
+                  <span id="pill-eye">Varşova, Polonya • Uluslararası İş & Girişimcilik Deneyimi</span>
+                </div>
+                <div class="story-pill">
+                  <span class="story-pill-icon">🌿</span>
+                  <span id="pill-hobby">Trekking, Pilates, Dünya Edebiyatı (*Gurur ve Önyargı*) & Müzik</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="story-gallery-preview">
+              <div class="story-img-card" onclick="openModal('images/hero-portrait.jpg', 'Brama Krakowska Meydanı — Polonya Keşifleri')">
+                <img src="images/hero-portrait.jpg" alt="Lublin Brama Krakowska" />
+              </div>
+              <div class="story-img-card" onclick="openModal('images/graduation-flowers.jpg', 'YBS (MIS) Akademik Yolculuğu & Çiçekler')">
+                <img src="images/graduation-flowers.jpg" alt="Akademik Portre" />
+              </div>
+              <div class="story-img-card" onclick="openModal('images/airport-departure.jpg', 'Avrupa Yolculuğu Başlangıcı — EYE Polonya')">
+                <img src="images/airport-departure.jpg" alt="Havalimanı Pasaport Çıkışı" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Comprehensive Photo Gallery Grid -->
+          <div class="gallery-controls">
+            <button class="gallery-filter-btn active" data-gallery-filter="all" id="gf-all">Tüm Fotoğraflar</button>
+            <button class="gallery-filter-btn" data-gallery-filter="poland" id="gf-poland">Polonya & Gezi</button>
+            <button class="gallery-filter-btn" data-gallery-filter="moments" id="gf-grad">Özel Anlar</button>
+            <button class="gallery-filter-btn" data-gallery-filter="lifestyle" id="gf-life">Yaşam & Doğa</button>
+          </div>
+
+          <div class="photo-gallery-grid" id="photo-grid">
+            <div class="photo-item" data-category="poland" onclick="openModal('images/hero-portrait.jpg', 'Tarihi Meydan & Brama Krakowska — Polonya')">
+              <img src="images/hero-portrait.jpg" alt="Tarihi Meydan" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Brama Krakowska</h4>
+                <p>Polonya Keşifleri</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="moments" onclick="openModal('images/graduation-cap.jpg', 'Akademik Başarı & Coşku — YBS (MIS)')">
+              <img src="images/graduation-cap.jpg" alt="Akademik Coşku" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Akademik Anlar</h4>
+                <p>YBS (MIS) Yolculuğu</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="poland" onclick="openModal('images/lublin-balloons.jpg', 'Eski Şehir Balonlu Sokak')">
+              <img src="images/lublin-balloons.jpg" alt="Balonlu Sokak" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Balonlu Sokak</h4>
+                <p>Tarihi Mimari & Sanat</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="poland" onclick="openModal('images/lublin-poppies.jpg', 'Perliczka Cafe & Çiçekli Mimari')">
+              <img src="images/lublin-poppies.jpg" alt="Perliczka Cafe" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Perliczka Cafe</h4>
+                <p>Estetik Şehir Dokusu</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="poland" onclick="openModal('images/lublin-castle.jpg', 'Ulusal Müze & Kale')">
+              <img src="images/lublin-castle.jpg" alt="Polonya Kalesi" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Muzeum Narodowe</h4>
+                <p>Tarihi Miras</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="poland" onclick="openModal('images/poland-skansen.jpg', 'Geleneksel Polonya Evi — Skansen')">
+              <img src="images/poland-skansen.jpg" alt="Skansen Polonya" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Skansen Açık Hava Müzesi</h4>
+                <p>Geleneksel Kültür</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="lifestyle" onclick="openModal('images/poland-lake.jpg', 'Polonya Doğa Parkı & Gölet')">
+              <img src="images/poland-lake.jpg" alt="Doğa Göleti" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Doğa & Gölet</h4>
+                <p>Huzurlu Yürüyüş Rotaları</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="lifestyle" onclick="openModal('images/lifestyle-rabbit.jpg', 'Evcil Dostum ile Sevimli Bir An')">
+              <img src="images/lifestyle-rabbit.jpg" alt="Evcil Tavşanım" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Sevimli Dostum</h4>
+                <p>Pozitif Enerji & Yaşam</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="lifestyle" onclick="openModal('images/lifestyle-nature-music.jpg', 'Doğada Müzik ve Yürüyüş')">
+              <img src="images/lifestyle-nature-music.jpg" alt="Doğada Müzik" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Müzik & Doğa</h4>
+                <p>İlham ve Odaklanma</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="poland" onclick="openModal('images/lublin-goat-fountain.jpg', 'Polonya Şehir Simgesi')">
+              <img src="images/lublin-goat-fountain.jpg" alt="Keçi Heykeli" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Koziołek Heykeli</h4>
+                <p>Şehir Simgesi</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="moments" onclick="openModal('images/graduation-flowers.jpg', 'Akademik Anlar & Çiçekler')">
+              <img src="images/graduation-flowers.jpg" alt="Akademik Portre" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Akademik Anlar</h4>
+                <p>%100 İngilizce YBS (MIS)</p>
+              </div>
+            </div>
+
+            <div class="photo-item" data-category="lifestyle" onclick="openModal('images/lifestyle-night.jpg', 'Akşam Işıkları ve Şıklık')">
+              <img src="images/lifestyle-night.jpg" alt="Gece Portresi" loading="lazy" />
+              <div class="photo-overlay">
+                <h4>Zarif Anlar</h4>
+                <p>Sosyal Yaşam</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PART 5: TIMELINE (EXPERIENCE & EDUCATION) ===== -->
+      <section id="timeline">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-badge badge-tech">
+              <i class="fa-solid fa-timeline"></i> <span id="tl-badge-text">Kariyer & Eğitim</span>
+            </span>
+            <h2 class="section-title" id="tl-sec-title">Deneyim & Eğitim Zaman Çizelgesi</h2>
+            <p class="section-desc" id="tl-sec-desc">
+              Kronolojik olarak iş deneyimlerim, uluslararası programlarım ve akademik geçmişim.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="bento-card timeline-card">
+                <div class="timeline-date">2026 - Günümüz • Varşova, Polonya</div>
+                <h3 class="timeline-title" id="tl-item1-title">Erasmus for Young Entrepreneurs (EYE)</h3>
+                <div class="timeline-subtitle" id="tl-item1-sub">Avrupa Birliği Girişimcilik & İş Ekosistemi Programı</div>
+                <p class="timeline-body" id="tl-item1-body">
+                  Varşova, Polonya'da uluslararası bir iş ortamında günlük akıcı İngilizce iletişim ile mobil uygulama geliştirme, büyüme ve içerik operasyonları üzerine çalışıyorum.
+                </p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="bento-card timeline-card">
+                <div class="timeline-date">11/2025 - Günümüz • Remote</div>
+                <h3 class="timeline-title" id="tl-item2-title">UGC & Content Specialist</h3>
+                <div class="timeline-subtitle">Sone (Mobil Müzik Uygulaması)</div>
+                <p class="timeline-body" id="tl-item2-body">
+                  TikTok organik büyümesi ve kullanıcı kazanımı için viral video konseptleri, içerik üretici briefleri ve video kalite/revizyon süreçlerini yönetiyorum.
+                </p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="bento-card timeline-card">
+                <div class="timeline-date">06/2024 - 01/2025 • 8 Ay (Hybrid)</div>
+                <h3 class="timeline-title" id="tl-item3-title">Uzun Dönem Yazılım Geliştirme Stajyeri</h3>
+                <div class="timeline-subtitle">Basefy Company</div>
+                <p class="timeline-body" id="tl-item3-body">
+                  Agile takımda C#, .NET ve SQL Server kullanarak backend servisleri, API geliştirme, veritabanı optimizasyonu ve sistem testlerinde 8 ay görev aldım.
+                </p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="bento-card timeline-card">
+                <div class="timeline-date">01/2023 - 12/2024</div>
+                <h3 class="timeline-title" id="tl-item4-title">İçerik Üreticisi & Büyüme Lideri</h3>
+                <div class="timeline-subtitle">Kişisel Marka (10.000+ Organik Takipçi)</div>
+                <p class="timeline-body" id="tl-item4-body">
+                  Kısa videolar ile 0'dan 10.000+ takipçiye ulaşan organik bir topluluk kurdum; 100+ farklı içerik formatı test ederek kanca oranlarını modelledim.
+                </p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="bento-card timeline-card">
+                <div class="timeline-date">Adana Alparslan Türkeş BTÜ</div>
+                <h3 class="timeline-title" id="tl-item5-title">Yönetim Bilişim Sistemleri (MIS - %100 İngilizce)</h3>
+                <div class="timeline-subtitle">Veritabanı Sistemleri, İstatistik, İş Analitiği & Yazılım</div>
+                <p class="timeline-body" id="tl-item5-body">
+                  Veritabanı Sistemleri, İstatistik, İş Analitiği, Yazılım Geliştirme ve Nesne Yönelimli Programlama odaklı İngilizce müfredat ve teknik projeler.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PART 6: DUAL CV DOWNLOADS & CONTACT ===== -->
+      <section id="contact">
+        <div class="container">
+          <!-- Dual CV Download Cards -->
+          <div id="cv-downloads" style="scroll-margin-top: 100px;">
+            <div class="section-header">
+              <span class="section-badge badge-ugc">
+                <i class="fa-solid fa-file-arrow-down"></i> <span id="cv-sec-badge">Özgeçmiş Dosyaları</span>
+              </span>
+              <h2 class="section-title" id="cv-sec-title">Hedefinize Uygun CV'yi İndirin</h2>
+              <p class="section-desc" id="cv-sec-desc">
+                İster Veri Analitiği pozisyonları ister UGC & Büyüme Pazarlaması rolleri için detaylı özgeçmişime tek tıkla ulaşabilirsiniz.
+              </p>
+            </div>
+
+            <div class="cv-download-grid">
+              <!-- CV Card 1: Data Analyst -->
+              <div class="bento-card cv-card cv-card-data">
+                <div>
+                  <div class="cv-card-top">
+                    <div class="cv-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div>
+                      <h3 class="cv-title">Data Analyst CV</h3>
+                      <div class="cv-subtitle">SQL • Python • Power BI • DAX</div>
+                    </div>
+                  </div>
+                  <p class="cv-desc" id="cv-data-desc">
+                    4 kapsamlı portfolyo projesi (NorthStar Commerce, Sales Performance, HR Analytics, Customer Churn) ve 8 aylık teknik staj deneyimini içeren analitik CV.
+                  </p>
+                  <ul class="cv-bullets">
+                    <li>SQL Server & Karmaşık Sorgulama</li>
+                    <li>Python (pandas, NumPy) Veri Temizleme & EDA</li>
+                    <li>Power BI & DAX İnteraktif Panoları</li>
+                    <li>İstatistik & Kök Neden Analitiği</li>
+                  </ul>
+                </div>
+                <a href="assets/cv/gulsum-utlu-data-analyst-cv.pdf" download="Gulsum_Utlu_Data_Analyst_CV.pdf" class="btn btn-primary" style="background: var(--accent-data-gradient);">
+                  <i class="fa-solid fa-download"></i> <span id="btn-dl-data">Data Analyst CV İndir (PDF)</span>
+                </a>
+              </div>
+
+              <!-- CV Card 2: UGC & Growth -->
+              <div class="bento-card cv-card cv-card-ugc">
+                <div>
+                  <div class="cv-card-top">
+                    <div class="cv-icon"><i class="fa-brands fa-tiktok"></i></div>
+                    <div>
+                      <h3 class="cv-title">UGC & Growth CV</h3>
+                      <div class="cv-subtitle">Short-Form Content • ASO • App Marketing</div>
+                    </div>
+                  </div>
+                  <p class="cv-desc" id="cv-ugc-desc">
+                    Sone mobil müzik uygulaması, 10K+ topluluk yönetimi, ASO vaka çalışmaları, Polonya EYE programı ve kreatif test süreçlerini içeren büyüme odaklı CV.
+                  </p>
+                  <ul class="cv-bullets">
+                    <li>UGC & TikTok Video Stratejisi</li>
+                    <li>Viral Kanca (Hook) & Senaryo Yazımı</li>
+                    <li>App Store Optimization (Astro & Sensor Tower)</li>
+                    <li>İçerik Üretici Briefing & Kalite Kontrolü</li>
+                  </ul>
+                </div>
+                <a href="assets/cv/gulsum-utlu-ugc-growth-cv.pdf" download="Gulsum_Utlu_UGC_Growth_CV.pdf" class="btn btn-primary" style="background: var(--accent-ugc-gradient);">
+                  <i class="fa-solid fa-download"></i> <span id="btn-dl-ugc">UGC & Growth CV İndir (PDF)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Contact & Form -->
+          <div class="section-header" style="margin-top: 3.5rem;">
+            <span class="section-badge badge-tech">
+              <i class="fa-solid fa-envelope-open-text"></i> <span id="contact-badge-text">Bana Ulaşın</span>
+            </span>
+            <h2 class="section-title" id="contact-sec-title">Birlikte Harika Projeler Üretelim</h2>
+            <p class="section-desc" id="contact-sec-desc">
+              Tam zamanlı, hibrit veya uzaktan (remote) iş teklifleri, UGC iş birlikleri veya projeleriniz için aşağıdaki formdan ya da doğrudan iletişim kanallarımdan bana ulaşabilirsiniz.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Contact Info Sidebar -->
+            <div class="contact-info">
+              <div class="contact-card-item">
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="contact-details">
+                  <h4 id="lbl-email-title">E-posta</h4>
+                  <a href="mailto:utlu.uu09@gmail.com">utlu.uu09@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="contact-details">
+                  <h4 id="lbl-phone-title">Telefon / WhatsApp</h4>
+                  <a href="tel:+905522790901">+90 552 279 09 01</a>
+                </div>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="contact-details">
+                  <h4>LinkedIn</h4>
+                  <a href="https://linkedin.com/in/utlu-uu09" target="_blank" rel="noopener">linkedin.com/in/utlu-uu09</a>
+                </div>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="contact-details">
+                  <h4>GitHub</h4>
+                  <a href="https://github.com/utluuu" target="_blank" rel="noopener">github.com/utluuu</a>
+                </div>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-details">
+                  <h4 id="lbl-loc-title">Lokasyon</h4>
+                  <p id="lbl-loc-val">Varşova, Polonya (EYE) / Adana, Türkiye</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Formspree Contact Form -->
+            <div class="bento-card contact-form-wrap">
+              <form id="contact-form" action="https://formspree.io/f/xldleokl" method="POST">
+                <div class="form-group">
+                  <label for="name" class="form-label" id="label-name">Adınız Soyadınız</label>
+                  <input type="text" id="name" name="name" class="form-control" placeholder="Adınızı giriniz" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label" id="label-email">E-posta Adresiniz</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="ornek@alanadi.com" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label" id="label-subject">Konu / Pozisyon</label>
+                  <input type="text" id="subject" name="subject" class="form-control" placeholder="Proje, UGC İş Birliği veya İş Fırsatı" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="message" class="form-label" id="label-message">Mesajınız</label>
+                  <textarea id="message" name="message" class="form-control" placeholder="Mesajınızı buraya yazınız..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="contact-submit" style="width: 100%;">
+                  <i class="fa-solid fa-paper-plane"></i> <span id="btn-send-text">Mesajı Gönder</span>
+                </button>
+              </form>
+              <div id="form-success"></div>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
-    
+
+    <!-- ===== LIGHTBOX IMAGE MODAL ===== -->
     <div id="modal" class="modal" onclick="closeModal()">
-      <span class="close">&times;</span>
-      <img class="modal-content" id="modal-img">
+      <div class="modal-content-wrap" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <img class="modal-img" id="modal-img" src="" alt="Önizleme">
+        <div class="modal-caption" id="modal-caption"></div>
+      </div>
     </div>
 
+    <!-- ===== FOOTER ===== -->
     <footer>
-      <p id="footer-text">&copy; Tüm hakları saklıdır.</p>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3 class="logo-text"><span>Gülsüm</span>Utlu</h3>
+            <p id="footer-bio">Data-Driven Analytics • Creative UGC Growth • Full-Stack Development</p>
+          </div>
+
+          <div class="social-links">
+            <a href="https://linkedin.com/in/utlu-uu09" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/utluuu" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:utlu.uu09@gmail.com" class="social-btn" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p id="footer-text">&copy; 2026 Gülsüm Utlu. Tüm hakları saklıdır.</p>
+        </div>
+      </div>
     </footer>
 
     <script src="main.js"></script>
