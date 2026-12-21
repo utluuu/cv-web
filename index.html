@@ -14,7 +14,7 @@
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
-    <link rel="stylesheet" href="style.css?v=2.0" />
+    <link rel="stylesheet" href="style.css?v=4.0" />
   </head>
   <body>
     <!-- Ambient Background Blobs -->
@@ -72,24 +72,16 @@
       <section id="hero">
         <div class="container hero-grid">
           <div class="hero-content">
-            <div class="hero-welcome-badge" id="hero-badge">
-              <i class="fa-solid fa-sparkles"></i>
-              <span>Global & Remote Fırsatlara Açık</span>
-            </div>
+            <div class="hero-welcome-badge" id="hero-badge"><i class="fa-solid fa-circle"></i> Uzaktan çalışmaya açığım</div>
             
-            <h1 class="hero-title" id="hero-title">
-              Merhaba, Ben <br>
-              <span class="gradient-text">Gülsüm Utlu</span>
-            </h1>
+            <h1 class="hero-title" id="hero-title">Gülsüm Utlu</h1>
 
-            <p class="hero-subtitle" id="hero-subtitle">Veri analitiği, mobil uygulama büyümesi ve yazılım geliştirme</p>
+            <p class="hero-subtitle" id="hero-subtitle">Full Stack Geliştirici · Actora Studio Kurucusu</p>
 
-            <p class="hero-bio" id="hero-bio">Polonya’da Erasmus for Young Entrepreneurs (EYE) programına katıldıktan sonra Türkiye’ye döndüm. Sone için kısa videolar üretiyor, Power BI ve Python ile kullanıcı davranışlarını analiz ediyorum. Actora Studio ise yazılım ve içerik üretimine olan ilgimi bir araya getiriyor.</p>
+            <p class="hero-bio" id="hero-bio">Actora Studio’yu C# ve .NET 8 ile geliştirdim. Bir ürün bağlantısını kısa reklam videolarına dönüştüren bu platformda web arayüzünden video işleme altyapısına kadar tüm süreci yönetiyorum. Polonya’daki Erasmus for Young Entrepreneurs deneyimimin ardından Türkiye’ye döndüm.</p>
 
             <div class="hero-actions">
-              <a href="#ugc-growth" class="btn btn-primary" id="hero-btn-projects">
-                <i class="fa-solid fa-rocket"></i> Uzmanlık Alanlarımı Keşfet
-              </a>
+              <a href="#actora" class="btn btn-primary" id="hero-btn-projects">Actora Studio <i class="fa-solid fa-arrow-down"></i></a>
               <a href="#cv-downloads" class="btn btn-outline" id="hero-btn-cv">
                 <i class="fa-solid fa-file-pdf"></i> CV İndir
               </a>
@@ -125,39 +117,28 @@
               <img src="images/hero-portrait.jpg" data-alt-en="Portrait of Gülsüm Utlu" alt="Gülsüm Utlu - Portre" id="hero-img" />
             </div>
 
-            <!-- Floating Badges -->
-            <div class="floating-card floating-ugc">
-              <div class="floating-icon"><i class="fa-brands fa-tiktok"></i></div>
-              <div>
-                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-sone-sub">Sone Music App</div>
-                <div id="fb-sone-title">UGC & Büyüme Lideri</div>
-              </div>
-            </div>
-
-            <div class="floating-card floating-data">
-              <div class="floating-icon"><i class="fa-solid fa-chart-pie"></i></div>
-              <div>
-                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-data-sub">Veri & Analitik</div>
-                <div>SQL • Python • Power BI</div>
-              </div>
-            </div>
-
-            <div class="floating-card floating-tech">
-              <div class="floating-icon"><i class="fa-solid fa-code"></i></div>
-              <div>
-                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-tech-sub">Basefy (8 Ay Staj)</div>
-                <div>C# • .NET • Full-Stack</div>
-              </div>
-            </div>
-
-            <div class="floating-card floating-location">
-              <div class="floating-icon"><i class="fa-solid fa-location-dot"></i></div>
-              <div>
-                <div style="font-size: 0.72rem; color: var(--text-muted);" id="fb-loc-sub">Lokasyon</div>
-                <div id="fb-loc-val">Türkiye</div>
-              </div>
-            </div>
+            <a href="https://actorastudio.com/" target="_blank" rel="noopener" class="studio-link">
+              <img src="images/actora-icon.jpg" alt="" width="44" height="44">
+              <span><strong>Actora Studio</strong><small>actorastudio.com</small></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
           </div>
+        </div>
+      </section>
+
+      <section id="actora" class="container">
+        <div class="studio-feature">
+          <div>
+            <p class="studio-role" data-en="Founder & Full-Stack Developer">Kurucu & Full Stack Geliştirici</p>
+            <h2>Actora Studio</h2>
+            <p data-en="Paste a product link, choose an AI presenter and follow the video as it renders. Actora creates a short ad with a voiceover, lip sync and subtitles.">Ürün bağlantısını ekleyip bir yapay zekâ sunucusu seçiyorsun. Actora seslendirmeyi, dudak hareketlerini ve altyazıları eşleştirerek kısa bir reklam videosu hazırlıyor.</p>
+            <p data-en="I built the JavaScript interface and the REST API in ASP.NET Core 8. Background workers coordinate Python and FFmpeg, while the interface shows rendering progress. I deployed the platform with Docker and integrated Google sign-in and Stripe payments.">Arayüzü JavaScript ile, REST API’yi ASP.NET Core 8 ile geliştirdim. Arka planda Python ve FFmpeg ile çalışan video işleme sürecinin ilerlemesini arayüze yansıttım. Platformu Docker ile yayına aldım, Google ile giriş ve Stripe ödeme sistemini entegre ettim.</p>
+            <div class="stack"><span>C#</span><span>.NET 8</span><span>JavaScript</span><span>Python</span><span>FFmpeg</span><span>Docker</span></div>
+            <a href="https://actorastudio.com/" class="btn" target="_blank" rel="noopener">actorastudio.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+          <a class="studio-preview" href="https://actorastudio.com/" target="_blank" rel="noopener">
+            <img src="images/actora-studio.jpg" width="1300" height="820" alt="Actora Studio" loading="lazy">
+          </a>
         </div>
       </section>
 
@@ -508,21 +489,11 @@
               <i class="fa-solid fa-laptop-code"></i> <span id="tech-badge-text">Part 3 • Yazılım & Full-Stack</span>
             </span>
             <h2 class="section-title" id="tech-sec-title">Full-Stack & Yazılım Geliştirme</h2>
-            <p class="section-desc" id="tech-sec-desc">
-              Basefy şirketindeki 8 aylık C#/.NET ve SQL Server staj deneyimim, RESTful API entegrasyonları, modern web ve Unity oyun geliştirme projelerim.
-            </p>
+            <p class="section-desc" id="tech-sec-desc">Actora Studio’da .NET 8 ile geliştirdiğim video işleme altyapısı, Basefy’deki sekiz aylık stajım ve diğer yazılım projelerim.</p>
           </div>
 
           <div class="bento-grid">
-            <article class="bento-card col-span-12 bento-tech-accent" id="actora">
-              <div class="card-icon-tag">
-                <div class="card-icon icon-tech"><i class="fa-solid fa-film"></i></div>
-                <span class="card-status-pill" data-en="Featured project">Öne çıkan proje</span>
-              </div>
-              <h3 class="card-title">Actora Studio</h3>
-              <p class="card-desc" data-en="Actora Studio turns product photos into short video ads with AI presenters. Brands can compare opening lines, try different scripts and adapt their videos for audiences in multiple languages.">Actora Studio, ürün fotoğraflarından yapay zekâ sunucularıyla kısa reklam videoları oluşturuyor. Markalar farklı açılış cümlelerini karşılaştırabiliyor, senaryoları deneyebiliyor ve videolarını farklı dillere uyarlayabiliyor.</p>
-              <div><a class="btn btn-primary" href="https://actorastudio.com/" target="_blank" rel="noopener"><span data-en="Explore Actora Studio">Actora Studio’yu incele</span> <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-            </article>
+            <a href="#actora" class="col-span-12 studio-jump">Actora Studio · C# / .NET 8 <span data-en="View project ↑">Projeyi incele ↑</span></a>
 
             <!-- Featured Internship: Basefy (Col-Span-12) -->
             <div class="bento-card col-span-12 bento-tech-accent bento-hero-flagship">
@@ -668,7 +639,7 @@
                 <img src="images/hero-portrait.jpg" data-alt-en="Brama Krakowska in Lublin, Poland" alt="Lublin Brama Krakowska" />
               </div>
               <div class="story-img-card" role="button" tabindex="0">
-                <img src="images/graduation-flowers.jpg" data-alt-en="Graduation flowers" alt="Akademik Portre" />
+                <img src="images/lublin-square.jpg" data-alt-en="Lublin square, Poland" alt="Lublin Meydanı, Polonya" />
               </div>
               <div class="story-img-card" role="button" tabindex="0">
                 <img src="images/airport-departure.jpg" data-alt-en="Leaving for Poland for the EYE program" alt="Havalimanı Pasaport Çıkışı" />
@@ -676,11 +647,15 @@
             </div>
           </div>
 
-          <!-- Comprehensive Photo Gallery Grid -->
+        </div>
+      </section>
+      <section id="gallery">
+        <div class="container">
+          <h2 class="section-title" data-en="Photo gallery">Fotoğraf galerisi</h2>
           <div class="gallery-controls">
             <button class="gallery-filter-btn active" data-gallery-filter="all" id="gf-all">Tüm Fotoğraflar</button>
             <button class="gallery-filter-btn" data-gallery-filter="poland" id="gf-poland">Polonya & Gezi</button>
-            <button class="gallery-filter-btn" data-gallery-filter="moments" id="gf-grad">Özel Anlar</button>
+            <button class="gallery-filter-btn" data-gallery-filter="moments" id="gf-grad">Mezuniyet · Adana</button>
             <button class="gallery-filter-btn" data-gallery-filter="lifestyle" id="gf-life">Yaşam & Doğa</button>
           </div>
 
@@ -694,9 +669,9 @@
             </div>
 
             <div class="photo-item" data-category="moments" role="button" tabindex="0">
-              <img src="images/graduation-cap.jpg" data-alt-en="Graduation day" alt="Akademik Coşku" loading="lazy" />
+              <img src="images/graduation-cap.jpg" data-alt-en="Graduation day in Adana, Türkiye" alt="Adana’da mezuniyet günüm" loading="lazy" />
               <div class="photo-overlay">
-                <h4><span data-en="Graduation Day">Akademik Anlar</span></h4>
+                <h4><span data-en="Graduation · Adana">Mezuniyet · Adana</span></h4>
                 <p><span data-en="My MIS Journey">YBS (MIS) Yolculuğu</span></p>
               </div>
             </div>
@@ -766,9 +741,9 @@
             </div>
 
             <div class="photo-item" data-category="moments" role="button" tabindex="0">
-              <img src="images/graduation-flowers.jpg" data-alt-en="Graduation flowers" alt="Akademik Portre" loading="lazy" />
+              <img src="images/graduation-flowers.jpg" data-alt-en="Graduation flowers in Adana, Türkiye" alt="Adana’da mezuniyet çiçeklerim" loading="lazy" />
               <div class="photo-overlay">
-                <h4><span data-en="Graduation Day">Akademik Anlar</span></h4>
+                <h4><span data-en="Graduation · Adana">Mezuniyet · Adana</span></h4>
                 <p><span data-en="MIS Degree Taught in English">%100 İngilizce YBS (MIS)</span></p>
               </div>
             </div>
@@ -798,6 +773,15 @@
           </div>
 
           <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="bento-card timeline-card">
+                <div class="timeline-date" data-en="Nov 2025 – Present">Kasım 2025 – Günümüz</div>
+                <h3 class="timeline-title"><a href="#actora">Actora Studio ↗</a></h3>
+                <div class="timeline-subtitle" data-en="Founder & Full-Stack Developer">Kurucu & Full Stack Geliştirici</div>
+                <p class="timeline-body" data-en="I built and deployed an AI video platform with a JavaScript frontend, a .NET 8 API and background video processing.">JavaScript arayüzü, .NET 8 API’si ve arka planda çalışan video işleme servisleriyle yapay zekâ destekli bir reklam platformu geliştirip yayına aldım.</p>
+              </div>
+            </div>
             <!-- Timeline Item 1 -->
             <div class="timeline-item">
               <div class="timeline-dot"></div>
@@ -873,13 +857,32 @@
               <span class="section-badge badge-ugc">
                 <i class="fa-solid fa-file-arrow-down"></i> <span id="cv-sec-badge">Özgeçmiş Dosyaları</span>
               </span>
-              <h2 class="section-title" id="cv-sec-title">Hedefinize Uygun CV'yi İndirin</h2>
-              <p class="section-desc" id="cv-sec-desc">
-                İster Veri Analitiği pozisyonları ister UGC & Büyüme Pazarlaması rolleri için detaylı özgeçmişime tek tıkla ulaşabilirsiniz.
-              </p>
+              <h2 class="section-title" id="cv-sec-title">Özgeçmişlerim</h2>
+              <p class="section-desc" id="cv-sec-desc">Yazılım, veri analitiği ve mobil uygulama büyümesi için hazırladığım üç ayrı özgeçmiş.</p>
             </div>
 
             <div class="cv-download-grid">
+              <div class="bento-card cv-card cv-card-tech">
+                <div>
+                  <div class="cv-card-top">
+                    <div class="cv-icon"><i class="fa-solid fa-code"></i></div>
+                    <div>
+                      <h3 class="cv-title">Full Stack CV</h3>
+                      <div class="cv-subtitle">C# • .NET 8 • JavaScript</div>
+                    </div>
+                  </div>
+                  <p class="cv-desc" data-en="My work as the founder and full-stack developer of Actora Studio and my eight-month software internship at Basefy.">Actora Studio’daki kurucu ve Full Stack geliştirici rolüm ile Basefy’deki sekiz aylık yazılım stajım.</p>
+                  <ul class="cv-bullets">
+                    <li>ASP.NET Core 8 & REST API</li>
+                    <li>JavaScript, HTML & CSS</li>
+                    <li>SQL Server & Entity Framework Core</li>
+                    <li>Docker, Python & FFmpeg</li>
+                  </ul>
+                </div>
+                <a href="assets/cv/gulsum-utlu-fullstack-cv.pdf" download="Gulsum_Utlu_Full_Stack_CV.pdf" class="btn btn-primary">
+                  <i class="fa-solid fa-download"></i><span data-en="Download Full Stack CV (PDF)">Full Stack CV İndir (PDF)</span>
+                </a>
+              </div>
               <!-- CV Card 1: Data Analyst -->
               <div class="bento-card cv-card cv-card-data">
                 <div>
@@ -1058,6 +1061,6 @@
       </div>
     </footer>
 
-    <script src="main.js?v=3.0"></script>
+    <script src="main.js?v=4.0"></script>
   </body>
 </html>

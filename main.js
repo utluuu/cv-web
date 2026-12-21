@@ -20,25 +20,17 @@ document.addEventListener("DOMContentLoaded", function () {
       "status-badge": "Fırsatlara Açık",
 
       // Hero
-      "hero-badge": '<i class="fa-solid fa-sparkles"></i> <span>Global & Remote Fırsatlara Açık</span>',
-      "hero-title": 'Merhaba, Ben <br><span class="gradient-text">Gülsüm Utlu</span>',
-      "hero-subtitle": "Veri analitiği, mobil uygulama büyümesi ve yazılım geliştirme",
-      "hero-bio": "Polonya’da Erasmus for Young Entrepreneurs (EYE) programına katıldıktan sonra Türkiye’ye döndüm. Sone için kısa videolar üretiyor, Power BI ve Python ile kullanıcı davranışlarını analiz ediyorum. Actora Studio ise yazılım ve içerik üretimine olan ilgimi bir araya getiriyor.",
-      "hero-btn-projects": '<i class="fa-solid fa-rocket"></i> Uzmanlık Alanlarımı Keşfet',
+      "hero-badge": "<i class=\"fa-solid fa-circle\"></i> Uzaktan çalışmaya açığım",
+      "hero-title": "Gülsüm Utlu",
+      "hero-subtitle": "Full Stack Geliştirici · Actora Studio Kurucusu",
+      "hero-bio": "Actora Studio’yu C# ve .NET 8 ile geliştirdim. Bir ürün bağlantısını kısa reklam videolarına dönüştüren bu platformda web arayüzünden video işleme altyapısına kadar tüm süreci yönetiyorum. Polonya’daki Erasmus for Young Entrepreneurs deneyimimin ardından Türkiye’ye döndüm.",
+      "hero-btn-projects": "Actora Studio <i class=\"fa-solid fa-arrow-down\"></i>",
       "hero-btn-cv": '<i class="fa-solid fa-file-pdf"></i> CV İndir',
       "hero-btn-contact": '<i class="fa-solid fa-paper-plane"></i> İletişim',
       "stat-intern": "Full-Stack Stajı",
       "stat-creator": "Organik Büyüme",
       "stat-bi": "Power BI & SQL",
       "stat-global": "Global Deneyim",
-
-      // Floating Hero Badges
-      "fb-sone-sub": "Sone Music App",
-      "fb-sone-title": "UGC & Büyüme Lideri",
-      "fb-data-sub": "Veri & Analitik",
-      "fb-tech-sub": "Basefy (8 Ay Staj)",
-      "fb-loc-sub": "Lokasyon",
-      "fb-loc-val": "Türkiye",
 
       // Role Filter Tabs
       "tab-all": "Tüm Alanlar",
@@ -104,7 +96,7 @@ document.addEventListener("DOMContentLoaded", function () {
       // Part 3: Tech
       "tech-badge-text": "Part 3 • Yazılım & Full-Stack",
       "tech-sec-title": "Full-Stack & Yazılım Geliştirme",
-      "tech-sec-desc": "Basefy şirketindeki 8 aylık C#/.NET ve SQL Server staj deneyimim, RESTful API entegrasyonları, modern web ve Unity oyun geliştirme projelerim.",
+      "tech-sec-desc": "Actora Studio’da .NET 8 ile geliştirdiğim video işleme altyapısı, Basefy’deki sekiz aylık stajım ve diğer yazılım projelerim.",
       "basefy-title": "Basefy Company — Uzun Dönem Yazılım Stajyeri",
       "basefy-desc": "Basefy bünyesinde Agile/Scrum metodolojisiyle çalışan yazılım ekibiyle gerçek dünya projelerinde 8 ay boyunca aktif rol aldım.",
       "basefy-p1": "C# ve .NET kullanarak backend servisleri, API geliştirme, iş mantığı katmanları ve SQL Server veritabanı operasyonları.",
@@ -125,7 +117,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "pill-hobby": "Trekking, Pilates, Dünya Edebiyatı (*Gurur ve Önyargı*) & Müzik",
       "gf-all": "Tüm Fotoğraflar",
       "gf-poland": "Polonya & Gezi",
-      "gf-grad": "Özel Anlar",
+      "gf-grad": "Mezuniyet · Adana",
       "gf-life": "Yaşam & Doğa",
 
       // Part 5: Timeline
@@ -146,8 +138,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Part 6: CVs & Contact
       "cv-sec-badge": "Özgeçmiş Dosyaları",
-      "cv-sec-title": "Hedefinize Uygun CV'yi İndirin",
-      "cv-sec-desc": "İster Veri Analitiği pozisyonları ister UGC & Büyüme Pazarlaması rolleri için detaylı özgeçmişime tek tıkla ulaşabilirsiniz.",
+      "cv-sec-title": "Özgeçmişlerim",
+      "cv-sec-desc": "Yazılım, veri analitiği ve mobil uygulama büyümesi için hazırladığım üç ayrı özgeçmiş.",
       "cv-data-desc": "4 kapsamlı portfolyo projesi (NorthStar Commerce, Sales Performance, HR Analytics, Customer Churn) ve 8 aylık teknik staj deneyimini içeren analitik CV.",
       "cv-ugc-desc": "Sone mobil müzik uygulaması, 10K+ topluluk yönetimi, ASO vaka çalışmaları, Polonya EYE programı ve kreatif test süreçlerini içeren büyüme odaklı CV.",
       "btn-dl-data": "Data Analyst CV İndir (PDF)",
@@ -180,25 +172,17 @@ document.addEventListener("DOMContentLoaded", function () {
       "status-badge": "Open to Opportunities",
 
       // Hero
-      "hero-badge": '<i class="fa-solid fa-sparkles"></i> <span>Open to Global & Remote Roles</span>',
-      "hero-title": 'Hello, I am <br><span class="gradient-text">Gülsüm Utlu</span>',
-      "hero-subtitle": "Data Analytics, Mobile App Growth & Full-Stack Development",
-      "hero-bio": "I’m back in Türkiye after taking part in Erasmus for Young Entrepreneurs (EYE) in Poland. I develop short-form video concepts for Sone and analyze customer behavior with Python and Power BI. Actora Studio brings together my interests in software and creative content.",
-      "hero-btn-projects": '<i class="fa-solid fa-rocket"></i> Explore My Work',
+      "hero-badge": "<i class=\"fa-solid fa-circle\"></i> Open to remote work",
+      "hero-title": "Gülsüm Utlu",
+      "hero-subtitle": "Full-Stack Developer · Founder of Actora Studio",
+      "hero-bio": "I built Actora Studio with C# and .NET 8. It turns a product link into short video ads. I work across the stack, from the web interface to the video processing pipeline. I’m back in Türkiye after taking part in Erasmus for Young Entrepreneurs in Poland.",
+      "hero-btn-projects": "Actora Studio <i class=\"fa-solid fa-arrow-down\"></i>",
       "hero-btn-cv": '<i class="fa-solid fa-file-pdf"></i> Download CVs',
       "hero-btn-contact": '<i class="fa-solid fa-paper-plane"></i> Get in Touch',
       "stat-intern": "Full-Stack Internship",
       "stat-creator": "Organic Community",
       "stat-bi": "Power BI & SQL",
       "stat-global": "Global Experience",
-
-      // Floating Hero Badges
-      "fb-sone-sub": "Sone Music App",
-      "fb-sone-title": "UGC & Growth Lead",
-      "fb-data-sub": "Data & Analytics",
-      "fb-tech-sub": "Basefy (8 months)",
-      "fb-loc-sub": "Location",
-      "fb-loc-val": "Türkiye",
 
       // Role Filter Tabs
       "tab-all": "All Areas",
@@ -264,7 +248,7 @@ document.addEventListener("DOMContentLoaded", function () {
       // Part 3: Tech
       "tech-badge-text": "Part 3 • Software & Full-Stack",
       "tech-sec-title": "Full-Stack Development & Software Engineering",
-      "tech-sec-desc": "8-month backend engineering internship at Basefy (C#, .NET, SQL Server), RESTful API integrations, responsive web apps, and Unity 3D game development.",
+      "tech-sec-desc": "My work spans Actora Studio’s .NET 8 video pipeline, an eight-month internship at Basefy and a selection of web and game projects.",
       "basefy-title": "Basefy — Software Development Intern",
       "basefy-desc": "Collaborated for 8 months with the engineering team in an Agile/Scrum environment on production-grade systems.",
       "basefy-p1": "Developed backend logic, service layers, RESTful APIs, and database operations using C#, .NET, and SQL Server.",
@@ -285,7 +269,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "pill-hobby": "Hiking, Pilates, literature (Pride and Prejudice) and music",
       "gf-all": "All Photos",
       "gf-poland": "Poland & Travel",
-      "gf-grad": "Moments",
+      "gf-grad": "Graduation · Adana",
       "gf-life": "Lifestyle & Nature",
 
       // Part 5: Timeline
@@ -306,8 +290,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Part 6: CVs & Contact
       "cv-sec-badge": "Resume Downloads",
-      "cv-sec-title": "Choose a CV",
-      "cv-sec-desc": "Access my specialized resumes tailored for either Data Analytics & BI or UGC & Growth Marketing roles with one click.",
+      "cv-sec-title": "My CVs",
+      "cv-sec-desc": "Download my CV for full-stack development, data analytics or mobile app growth.",
       "cv-data-desc": "Featuring 4 portfolio analytics projects (NorthStar, Sales, HR Attrition, Customer Churn) and 8 months of software engineering experience.",
       "cv-ugc-desc": "My work with Sone, a community of over 10,000 followers, app store optimization, creative testing and my EYE experience in Poland.",
       "btn-dl-data": "Download Data Analyst CV (PDF)",
