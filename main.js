@@ -22,8 +22,8 @@ document.addEventListener("DOMContentLoaded", function () {
       // Hero
       "hero-badge": '<i class="fa-solid fa-sparkles"></i> <span>Global & Remote Fırsatlara Açık</span>',
       "hero-title": 'Merhaba, Ben <br><span class="gradient-text">Gülsüm Utlu</span>',
-      "hero-subtitle": "Where Data-Driven Analytics Meets Creative Growth & Full-Stack Tech",
-      "hero-bio": "Yönetim Bilişim Sistemleri (MIS - %100 İngilizce) altyapısına sahibim. Polonya'da Erasmus for Young Entrepreneurs (EYE) programında uluslararası iş ekosisteminde yer alıyorum. 8 aylık C#/.NET & SQL Server stajımdan gelen güçlü teknik altyapımı, Power BI ve Python ile veri analitiği yetkinliklerimi ve Sone müzik uygulamasındaki UGC / viral video büyüme tecrübemi bir araya getirerek ölçeklenebilir değer üretiyorum.",
+      "hero-subtitle": "Veri analitiği, mobil uygulama büyümesi ve yazılım geliştirme",
+      "hero-bio": "Polonya’da Erasmus for Young Entrepreneurs (EYE) programına katıldıktan sonra Türkiye’ye döndüm. Sone için kısa videolar üretiyor, Power BI ve Python ile kullanıcı davranışlarını analiz ediyorum. Actora Studio ise yazılım ve içerik üretimine olan ilgimi bir araya getiriyor.",
       "hero-btn-projects": '<i class="fa-solid fa-rocket"></i> Uzmanlık Alanlarımı Keşfet',
       "hero-btn-cv": '<i class="fa-solid fa-file-pdf"></i> CV İndir',
       "hero-btn-contact": '<i class="fa-solid fa-paper-plane"></i> İletişim',
@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "fb-data-sub": "Veri & Analitik",
       "fb-tech-sub": "Basefy (8 Ay Staj)",
       "fb-loc-sub": "Lokasyon",
-      "fb-loc-val": "Varşova (EYE) / TR",
+      "fb-loc-val": "Türkiye",
 
       // Role Filter Tabs
       "tab-all": "Tüm Alanlar",
@@ -65,8 +65,8 @@ document.addEventListener("DOMContentLoaded", function () {
       "aso-title": "App Store Optimization (ASO) & Büyüme",
       "aso-role": '<i class="fa-solid fa-mobile-screen-button"></i> Astro & Sensor Tower Analitiği',
       "aso-desc": "Mobil uygulamaların mağaza içi görünürlüğünü ve organik indirmelerini artırmak için veri odaklı ASO stratejileri uyguladım.",
-      "aso-f1": "<strong>Flashcard Dil Öğrenme Uygulaması:</strong> Astro ve Sensor Tower ile anahtar kelime boşluk analizi ve görsel optimizasyon yapılarak %15-20 organik arama görünürlüğü artışı.",
-      "aso-f2": "<strong>Manifest & Affirmation Uygulaması:</strong> Yüksek niyetli arama terimleri analizi ile mağaza listeleme ve ikon/ekran görüntüsü optimizasyonu.",
+      "aso-f1": "Astro ve Sensor Tower ile anahtar kelime boşluk analizi ve görsel optimizasyon yapılarak %15-20 organik arama görünürlüğü artışı.",
+      "aso-f2": "Yüksek niyetli arama terimleri analizi ile mağaza listeleme ve ikon/ekran görüntüsü optimizasyonu.",
       "aso-f3": "Kreatif performans analiz panosu ile kampanya KPI'ları ve kitle tutundurma takibi.",
       "framework-title": '<i class="fa-solid fa-arrows-spin" style="color: var(--accent-ugc);"></i> 4 Aşamalı UGC & Büyüme Metodolojisi',
       "step1-title": "Kreatif & Kanca Araştırması",
@@ -116,10 +116,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Part 4: Story & Gallery
       "story-badge-text": "Part 4 • Uluslararası Deneyim & Yaşam",
-      "story-sec-title": "Polonya (EYE) Yolculuğum & Hikayem",
-      "story-sec-desc": "Erasmus for Young Entrepreneurs programı ile Polonya'daki iş ekosistemi, kültürlerarası iletişim, doğa tutkum ve yaşam tarzım.",
-      "story-p1": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi <strong>Yönetim Bilişim Sistemleri (MIS - %100 İngilizce)</strong> altyapımın ardından, Avrupa Birliği'nin prestijli <strong>Erasmus for Young Entrepreneurs (EYE)</strong> programı kapsamında <strong>Varşova, Polonya</strong>'ya geldim.",
-      "story-p2": "Varşova'da günlük olarak C1 seviyesinde profesyonel İngilizce iletişim kuruyor, global iş kültürü, mobil uygulama geliştiriciliği ve büyüme stratejileri üzerine deneyim kazanıyorum. Seyahatlerimde ise Polonya'nın tarihi ve doğal rotalarını keşfediyorum.",
+      "story-sec-title": "Polonya’da girişimcilik deneyimim",
+      "story-sec-desc": "Varşova’daki iş deneyimimden Lublin sokaklarına, Polonya’dan anılarım.",
+      "story-p1": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesinde Yönetim Bilişim Sistemleri eğitimimi İngilizce aldım. Ardından Erasmus for Young Entrepreneurs programı kapsamında Varşova’ya gittim.",
+      "story-p2": "Varşova’da her gün İngilizce iletişim kurarak mobil uygulama geliştirme ve kullanıcı kazanımı üzerine çalıştım. Türkiye’ye dönmeden önce Lublin’in tarihi sokaklarını ve Polonya’nın doğasını keşfettim.",
       "pill-edu": "YBS (MIS - %100 İngilizce) Altyapısı & YetGen Akademi",
       "pill-eye": "Varşova, Polonya • Uluslararası İş & Girişimcilik Deneyimi",
       "pill-hobby": "Trekking, Pilates, Dünya Edebiyatı (*Gurur ve Önyargı*) & Müzik",
@@ -134,7 +134,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "tl-sec-desc": "Kronolojik olarak iş deneyimlerim, uluslararası programlarım ve akademik geçmişim.",
       "tl-item1-title": "Erasmus for Young Entrepreneurs (EYE)",
       "tl-item1-sub": "Avrupa Birliği Girişimcilik & İş Ekosistemi Programı",
-      "tl-item1-body": "Varşova, Polonya'da uluslararası bir iş ortamında günlük akıcı İngilizce iletişim ile mobil uygulama geliştirme, büyüme ve içerik operasyonları üzerine çalışıyorum.",
+      "tl-item1-body": "Varşova’da uluslararası bir ekiple mobil uygulama geliştirme, kullanıcı kazanımı ve içerik üretimi üzerine çalıştım.",
       "tl-item2-title": "UGC & Content Specialist",
       "tl-item2-body": "TikTok organik büyümesi ve kullanıcı kazanımı için viral video konseptleri, içerik üretici briefleri ve video kalite/revizyon süreçlerini yönetiyorum.",
       "tl-item3-title": "Uzun Dönem Yazılım Geliştirme Stajyeri",
@@ -158,7 +158,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "lbl-email-title": "E-posta",
       "lbl-phone-title": "Telefon / WhatsApp",
       "lbl-loc-title": "Lokasyon",
-      "lbl-loc-val": "Varşova, Polonya (EYE) / Adana, Türkiye",
+      "lbl-loc-val": "Türkiye",
       "label-name": "Adınız Soyadınız",
       "label-email": "E-posta Adresiniz",
       "label-subject": "Konu / Pozisyon",
@@ -181,13 +181,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Hero
       "hero-badge": '<i class="fa-solid fa-sparkles"></i> <span>Open to Global & Remote Roles</span>',
-      "hero-title": 'Hello, I am <br><span class="gradient-text">Gulsum Utlu</span>',
-      "hero-subtitle": "Where Data-Driven Analytics Meets Creative Growth & Full-Stack Tech",
-      "hero-bio": "With a strong foundation in Management Information Systems (MIS - 100% English), I am currently based in Poland through the Erasmus for Young Entrepreneurs (EYE) program. Combining 8 months of C#/.NET & SQL Server engineering experience, Power BI & Python data analytics skills, and UGC / viral video scaling expertise at Sone mobile music app to build high-impact, scalable results.",
+      "hero-title": 'Hello, I am <br><span class="gradient-text">Gülsüm Utlu</span>',
+      "hero-subtitle": "Data Analytics, Mobile App Growth & Full-Stack Development",
+      "hero-bio": "I’m back in Türkiye after taking part in Erasmus for Young Entrepreneurs (EYE) in Poland. I develop short-form video concepts for Sone and analyze customer behavior with Python and Power BI. Actora Studio brings together my interests in software and creative content.",
       "hero-btn-projects": '<i class="fa-solid fa-rocket"></i> Explore My Work',
       "hero-btn-cv": '<i class="fa-solid fa-file-pdf"></i> Download CVs',
       "hero-btn-contact": '<i class="fa-solid fa-paper-plane"></i> Get in Touch',
-      "stat-intern": "Full-Stack Intern",
+      "stat-intern": "Full-Stack Internship",
       "stat-creator": "Organic Community",
       "stat-bi": "Power BI & SQL",
       "stat-global": "Global Experience",
@@ -196,12 +196,12 @@ document.addEventListener("DOMContentLoaded", function () {
       "fb-sone-sub": "Sone Music App",
       "fb-sone-title": "UGC & Growth Lead",
       "fb-data-sub": "Data & Analytics",
-      "fb-tech-sub": "Basefy (8-Month Intern)",
+      "fb-tech-sub": "Basefy (8 months)",
       "fb-loc-sub": "Location",
-      "fb-loc-val": "Warsaw (EYE) / TR",
+      "fb-loc-val": "Türkiye",
 
       // Role Filter Tabs
-      "tab-all": "All Pillars",
+      "tab-all": "All Areas",
       "tab-ugc": "UGC & App Growth",
       "tab-data": "Data Analytics & BI",
       "tab-tech": "Full-Stack & Software",
@@ -225,8 +225,8 @@ document.addEventListener("DOMContentLoaded", function () {
       "aso-title": "App Store Optimization (ASO) & Growth",
       "aso-role": '<i class="fa-solid fa-mobile-screen-button"></i> Astro & Sensor Tower Analytics',
       "aso-desc": "Executed data-driven ASO strategies to elevate store visibility and maximize organic search installs.",
-      "aso-f1": "<strong>Language Learning App (Flashcard):</strong> Conducted keyword research, gap analysis, and visual asset positioning via Astro & Sensor Tower (+15-20% search visibility uplift).",
-      "aso-f2": "<strong>Manifest & Affirmation App:</strong> Researched high-intent organic search queries and refined store listing assets.",
+      "aso-f1": "I used Astro and Sensor Tower to identify keyword gaps and improve store visuals, increasing organic search visibility by 15–20%.",
+      "aso-f2": "I researched high-intent search terms and optimized the store listing, icon and screenshots.",
       "aso-f3": "Built performance tracking dashboards to analyze creator retention, engagement trends, and campaign KPIs.",
       "framework-title": '<i class="fa-solid fa-arrows-spin" style="color: var(--accent-ugc);"></i> 4-Stage UGC & Growth Methodology',
       "step1-title": "Creative & Hook Research",
@@ -265,7 +265,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "tech-badge-text": "Part 3 • Software & Full-Stack",
       "tech-sec-title": "Full-Stack Development & Software Engineering",
       "tech-sec-desc": "8-month backend engineering internship at Basefy (C#, .NET, SQL Server), RESTful API integrations, responsive web apps, and Unity 3D game development.",
-      "basefy-title": "Basefy Company — Long-Term Software Development Intern",
+      "basefy-title": "Basefy — Software Development Intern",
       "basefy-desc": "Collaborated for 8 months with the engineering team in an Agile/Scrum environment on production-grade systems.",
       "basefy-p1": "Developed backend logic, service layers, RESTful APIs, and database operations using C#, .NET, and SQL Server.",
       "basefy-p2": "Conducted unit testing, system debugging, and API endpoint verification for AI & tech products.",
@@ -275,14 +275,14 @@ document.addEventListener("DOMContentLoaded", function () {
       "proj-city-desc": "Comprehensive city guide web portal highlighting historical heritage, landmarks, local cuisine, and contact forms.",
 
       // Part 4: Story & Gallery
-      "story-badge-text": "Part 4 • Global Immersion & Story",
-      "story-sec-title": "My Poland (EYE) Journey & Story",
-      "story-sec-desc": "Erasmus for Young Entrepreneurs in Poland, intercultural collaboration, passion for nature, literature, and active lifestyle.",
-      "story-p1": "With a strong academic background in <strong>Management Information Systems (MIS - 100% English)</strong> from Adana Alparslan Turkes STU, I relocated to <strong>Warsaw, Poland</strong> through the European Union's prestigious <strong>Erasmus for Young Entrepreneurs (EYE)</strong> program.",
-      "story-p2": "Communicating daily in professional C1 English within an international environment, I focus on mobile product growth, creator workflows, and tech innovation while enjoying discovering historical Polish cities like Lublin during travels.",
+      "story-badge-text": "Part 4 • International Experience",
+      "story-sec-title": "My time in Poland",
+      "story-sec-desc": "From working in Warsaw to exploring the streets of Lublin, here are a few memories from Poland.",
+      "story-p1": "I studied Management Information Systems in English at Adana Alparslan Türkeş Science and Technology University. I then joined the Erasmus for Young Entrepreneurs program in Warsaw.",
+      "story-p2": "In Warsaw, I used English daily while working on mobile app development and user acquisition. Before returning to Türkiye, I explored Lublin’s historic streets and the Polish countryside.",
       "pill-edu": "MIS (100% English) Academic Foundation & YetGen Academy",
-      "pill-eye": "Warsaw, Poland • European Business Ecosystem Immersion",
-      "pill-hobby": "Trekking, Pilates, World Literature (*Pride & Prejudice*) & Music",
+      "pill-eye": "Warsaw, Poland • International Business & Entrepreneurship",
+      "pill-hobby": "Hiking, Pilates, literature (Pride and Prejudice) and music",
       "gf-all": "All Photos",
       "gf-poland": "Poland & Travel",
       "gf-grad": "Moments",
@@ -293,11 +293,11 @@ document.addEventListener("DOMContentLoaded", function () {
       "tl-sec-title": "Experience & Education Timeline",
       "tl-sec-desc": "Chronological view of my professional roles, international programs, and academic milestones.",
       "tl-item1-title": "Erasmus for Young Entrepreneurs (EYE)",
-      "tl-item1-sub": "European Union Entrepreneurship & Business Immersion",
-      "tl-item1-body": "Based in Warsaw, Poland, collaborating daily in professional English on mobile app growth, digital marketing, and tech startup operations.",
+      "tl-item1-sub": "European Union entrepreneurship program",
+      "tl-item1-body": "I worked with an international team in Warsaw on mobile app development, user acquisition and content production.",
       "tl-item2-title": "UGC & Content Specialist",
       "tl-item2-body": "Spearheading TikTok organic acquisition, creator briefing frameworks, and video QA for Sone mobile music app.",
-      "tl-item3-title": "Long-Term Software Development Intern (8 Mos)",
+      "tl-item3-title": "Software Development Intern (8 months)",
       "tl-item3-body": "Engineered backend services, APIs, database operations, and system testing using C#, .NET, and SQL Server in an Agile team at Basefy.",
       "tl-item4-title": "Content Creator & Growth Lead",
       "tl-item4-body": "Scaled an organic community from 0 to 10,000+ followers through short-form video production; tested 100+ creative hooks.",
@@ -306,10 +306,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Part 6: CVs & Contact
       "cv-sec-badge": "Resume Downloads",
-      "cv-sec-title": "Download the Relevant CV for Your Goal",
+      "cv-sec-title": "Choose a CV",
       "cv-sec-desc": "Access my specialized resumes tailored for either Data Analytics & BI or UGC & Growth Marketing roles with one click.",
       "cv-data-desc": "Featuring 4 portfolio analytics projects (NorthStar, Sales, HR Attrition, Customer Churn) and 8 months of software engineering experience.",
-      "cv-ugc-desc": "Showcasing Sone music app UGC lead work, 10K+ community growth, ASO case studies, Poland EYE immersion, and creative frameworks.",
+      "cv-ugc-desc": "My work with Sone, a community of over 10,000 followers, app store optimization, creative testing and my EYE experience in Poland.",
       "btn-dl-data": "Download Data Analyst CV (PDF)",
       "btn-dl-ugc": "Download UGC & Growth CV (PDF)",
       "contact-badge-text": "Get in Touch",
@@ -318,21 +318,37 @@ document.addEventListener("DOMContentLoaded", function () {
       "lbl-email-title": "Email",
       "lbl-phone-title": "Phone / WhatsApp",
       "lbl-loc-title": "Location",
-      "lbl-loc-val": "Warsaw, Poland (EYE) / Adana, Turkiye",
+      "lbl-loc-val": "Türkiye",
       "label-name": "Full Name",
       "label-email": "Email Address",
       "label-subject": "Subject / Position",
       "label-message": "Your Message",
       "btn-send-text": "Send Message",
       "footer-bio": "Data-Driven Analytics • Creative UGC Growth • Full-Stack Development",
-      "footer-text": "© 2026 Gulsum Utlu. All rights reserved."
+      "footer-text": "© 2026 Gülsüm Utlu. All rights reserved."
     }
   };
 
   // =========================================================================
   // 2. LANGUAGE SWITCHER LOGIC
   // =========================================================================
-  let currentLang = localStorage.getItem("site_lang") || "tr";
+  const urlLang = new URLSearchParams(location.search).get("lang");
+  const validLanguage = value => ["tr", "en"].includes(value);
+  const savedLang = localStorage.getItem("site_lang");
+  let currentLang = validLanguage(urlLang) ? urlLang : validLanguage(savedLang) ? savedLang : "tr";
+  const description = document.querySelector('meta[name="description"]');
+  const originalDescription = description.content;
+  const photos = [...document.querySelectorAll(".story-img-card, .photo-item")];
+  photos.forEach(photo => {
+    const img = photo.querySelector("img");
+    photo.addEventListener("click", () => openModal(img.src, img.alt));
+    photo.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        photo.click();
+      }
+    });
+  });
 
   function setLanguage(lang) {
     currentLang = lang;
@@ -363,6 +379,31 @@ document.addEventListener("DOMContentLoaded", function () {
           el.textContent = dict[key];
         }
       }
+    }
+
+    const english = lang === "en";
+    document.querySelectorAll("[data-en]").forEach(el => {
+      el.dataset.tr ??= el.textContent;
+      el.textContent = english ? el.dataset.en : el.dataset.tr;
+    });
+    document.querySelectorAll("[data-alt-en]").forEach(img => {
+      img.dataset.altTr ??= img.alt;
+      img.alt = english ? img.dataset.altEn : img.dataset.altTr;
+    });
+    document.title = english ? "Gülsüm Utlu | Data Analytics, App Growth & Software Development" : "Gülsüm Utlu | Veri Analitiği, Uygulama Büyümesi ve Yazılım";
+    description.content = english ? "Explore Gülsüm Utlu’s work in data analytics, mobile app growth and software development, including Actora Studio." : originalDescription;
+    for (const [selector, tr, en] of [
+      ["#tr-btn", "Türkçe", "Turkish"], ["#en-btn", "İngilizce", "English"],
+      ["#theme-toggle", "Temayı değiştir", "Toggle theme"],
+      ["#mobile-toggle", "Menüyü aç veya kapat", "Toggle menu"],
+      [".modal-close", "Kapat", "Close preview"]
+    ]) document.querySelector(selector).setAttribute("aria-label", english ? en : tr);
+    trBtn.setAttribute("aria-pressed", !english);
+    enBtn.setAttribute("aria-pressed", english);
+    const url = new URL(location.href);
+    if (url.searchParams.get("lang") !== lang && (url.searchParams.has("lang") || english)) {
+      url.searchParams.set("lang", lang);
+      history.replaceState(history.state, "", url);
     }
 
     // Update Form Placeholders
@@ -508,6 +549,7 @@ document.addEventListener("DOMContentLoaded", function () {
   window.openModal = function (imgSrc, captionText) {
     if (modal && modalImg) {
       modalImg.src = imgSrc;
+      modalImg.alt = captionText;
       if (modalCaption) modalCaption.textContent = captionText || "";
       modal.classList.add("active");
       document.body.style.overflow = "hidden"; // Prevent page scroll while modal is open
@@ -538,12 +580,11 @@ document.addEventListener("DOMContentLoaded", function () {
   if (contactForm && formSuccess) {
     contactForm.addEventListener("submit", function (e) {
       e.preventDefault();
-      const originalBtnHtml = submitBtn?.innerHTML || "";
 
       // Loading state
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> ' + (currentLang === "tr" ? "Gönderiliyor..." : "Sending...");
+        submitBtn.setAttribute("aria-busy", "true");
       }
 
       const data = new FormData(contactForm);
@@ -561,10 +602,11 @@ document.addEventListener("DOMContentLoaded", function () {
             formSuccess.innerHTML = `
               <div style="padding: 1.5rem; background: rgba(16, 185, 129, 0.1); border: 1px solid #10b981; border-radius: 12px; color: #10b981;">
                 <i class="fa-solid fa-circle-check" style="font-size: 2rem; margin-bottom: 0.5rem;"></i>
-                <p style="font-size: 1.1rem; font-weight: 700;">${currentLang === "tr" ? "Teşekkürler! Mesajınız başarıyla iletildi." : "Thank you! Your message has been sent successfully."}</p>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">${currentLang === "tr" ? "En kısa sürede sizinle iletişime geçeceğim." : "I will get back to you as soon as possible."}</p>
+                <p style="font-size: 1.1rem; font-weight: 700;"><span data-tr="Teşekkürler! Mesajınız başarıyla iletildi." data-en="Thank you! Your message has been sent successfully.">Teşekkürler! Mesajınız başarıyla iletildi.</span></p>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;"><span data-tr="En kısa sürede sizinle iletişime geçeceğim." data-en="I will get back to you as soon as possible.">En kısa sürede sizinle iletişime geçeceğim.</span></p>
               </div>
             `;
+            setLanguage(currentLang);
           } else {
             throw new Error("Form submission failed");
           }
@@ -572,12 +614,13 @@ document.addEventListener("DOMContentLoaded", function () {
         .catch(() => {
           formSuccess.innerHTML = `
             <div style="padding: 1rem; background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; border-radius: 8px; color: #ef4444;">
-              <i class="fa-solid fa-circle-exclamation"></i> ${currentLang === "tr" ? "Bir hata oluştu. Lütfen doğrudan e-posta ile ulaşın." : "An error occurred. Please reach out via direct email."}
+              <i class="fa-solid fa-circle-exclamation"></i> <span data-tr="Bir hata oluştu. Lütfen doğrudan e-posta ile ulaşın." data-en="An error occurred. Please reach out via direct email.">Bir hata oluştu. Lütfen doğrudan e-posta ile ulaşın.</span>
             </div>
           `;
+          setLanguage(currentLang);
           if (submitBtn) {
             submitBtn.disabled = false;
-            submitBtn.innerHTML = originalBtnHtml;
+            submitBtn.removeAttribute("aria-busy");
           }
         });
     });
