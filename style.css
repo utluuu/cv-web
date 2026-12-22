@@ -1745,3 +1745,11 @@ footer {
   .hero-actions { display:grid; grid-template-columns:1fr 1fr; width:100%; }
   #hero-btn-projects { grid-column:span 2; }
 }
+
+.story-img-card.lublin-view { height: clamp(320px, 42vw, 510px); }
+.photo-gallery-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.photo-item { height:auto; aspect-ratio:4/5; }
+.photo-item img[src$="/river.jpg"] { object-position:18% center; }
+@media (max-width: 760px) {
+  .photo-gallery-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+}
